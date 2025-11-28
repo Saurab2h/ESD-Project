@@ -1,0 +1,9 @@
+FacultySalaryDistribution/target/
+FacultySalaryDistribution/src/main/resources/application.properties
+.DS_Store
+node_modules/
+dist/
+build/
+.env
+OAUTH_CREDENTIALS.md
+not_needed/
